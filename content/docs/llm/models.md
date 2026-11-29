@@ -35,6 +35,7 @@ tags:
 ### Speech recognition and text-to-speech (TTS)
 
 - [VoxCPM](https://github.com/OpenBMB/VoxCPM)
+- [Haru-4B](https://huggingface.co/higurashi-ai/Haru-4B)
 
 ### Document processing
 
