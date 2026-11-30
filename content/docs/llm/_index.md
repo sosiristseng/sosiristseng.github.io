@@ -9,7 +9,6 @@ Large language models (LLMs), APIs, agents, and harnesses.
 
 - [LLM models](models.md) : giant tables of numbers
 - [LLM front ends](frontends.md) : interacting with engines
-- [LLM engines](engines.md) : run LLM models
 
 ## Tools
 
