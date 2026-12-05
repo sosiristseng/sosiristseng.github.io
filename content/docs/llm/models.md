@@ -44,11 +44,13 @@ tags:
 
 ### Biology
 
-- [evo2](https://github.com/ArcInstitute/evo2)
 - [AlphaGenome](https://github.com/google-deepmind/alphagenome)
+- [evo2](https://github.com/ArcInstitute/evo2)
+- [Medgemma-2-26B](https://huggingface.co/google/medgemma-2-26B-A4B-it)
 
 ### Image generation
 
+- [Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) image upscaling.
 - [MiniMax-H3-Image](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image)
 - [Qwen-Image](https://huggingface.co/Qwen/Qwen-Image)
 - [Unlimited-SVG by Baidu](https://huggingface.co/baidu/Unlimited-SVG)
