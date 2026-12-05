@@ -51,6 +51,7 @@ tags:
 
 - [MiniMax-H3-Image](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image)
 - [Qwen-Image](https://huggingface.co/Qwen/Qwen-Image)
+- [Unlimited-SVG by Baidu](https://huggingface.co/baidu/Unlimited-SVG)
 
 ## Inference engines
 
