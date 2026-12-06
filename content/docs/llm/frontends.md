@@ -21,6 +21,7 @@ tags:
 - [Minimax code](https://github.com/MiniMax-AI/minimax-code) by Minimax.
 - [Qwen code](https://github.com/qwenLM/qwen-code) by Qwen.
 - [pi coding agent](https://pi.dev/): a minimalist agent. See also [oh-my-pi](https://github.com/can1357/oh-my-pi) for a preconfigured pi agent.
+- [mini swe agent](https://mini-swe-agent.com/): a minimalist agent for coding.
 
 **Deepseek**
 
