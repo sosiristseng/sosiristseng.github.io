@@ -66,21 +66,21 @@ Running with `llama.cpp` or GGUF-compatible engines:
 - [Unsloth](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)
 - [vLLM recipe](https://recipes.vllm.ai/Qwen/Qwen4-35B-A3B?hardware=dgx_spark_gb10&frontend=rust)
 - [SGLang recipe](https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B#hw=dgx-spark&variant=35b-a3b&quant=nvfp4&strategy=mtp)
-- [aktor-lab's recipe](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) using Basalt
-- [Mia's recipe](https://github.com/MiaAI-Lab/Qwen4-35B-FP8-DGX-Spark)
-- [myllmbox's recipe](https://github.com/myllmbox/qwen4-35B-A3B-recipe)
-- [tonyd2wild's recipe](https://github.com/tonyd2wild/Qwen4-35B-A3B-DGX-Spark)
+- [aktor-lab's recipe](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) with Basalt.
+- [Mia's recipe](https://github.com/MiaAI-Lab/Qwen4-35B-FP8-DGX-Spark) with Tensorfold.
+- [myllmbox's recipe](https://github.com/myllmbox/qwen4-35B-A3B-recipe) with a custom vLLM supporting an NVFP4 KV cache on a DGX spark.
+- [picom-codenv's recipe](https://github.com/picom-codenv/qwen4-35b-dgx-spark-sglang) : with SGLang and an NVFP4 KV cache (fp4_e4m3_block16) on a DGX spark.
 - [seppia](https://github.com/sfumato-ai/seppia) : Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini.
 
 ## Inkling 2 mini
 
 > Running the [Inkling 2 mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) model
 
-- [inkling-2-mini-spark by sxuff](https://github.com/sxuff/inkling-2-mini-spark) : Inkling 2 Mini on a single DGX Spark: vLLM + DSpark with custom INT8 draft kernels.
-- [Inkling-2-Mini-DGX-Spark-TensorFold by Mia AI](https://github.com/MiaAI-Lab/Inkling-2-Mini-DGX-Spark-TensorFold) : Inkling 2 Mini on a single DGX Spark
-- [vLLM recipe](https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini?hardware=dgx_spark_gb10&features=reasoning%2Cspec_decoding%2Ctool_calling)
-- [SGLang recipe](https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini#hw=gb300&quant=nvfp4&strategy=balanced)
+- [Mia's recipe](https://github.com/MiaAI-Lab/Inkling-2-Mini-DGX-Spark-TensorFold) on a single DGX Spark with Tensorfold.
 - [seppia](https://github.com/sfumato-ai/seppia) : Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini.
+- [SGLang recipe](https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini#hw=gb300&quant=nvfp4&strategy=balanced)
+- [sxuff's recipe](https://github.com/sxuff/inkling-2-mini-spark) on a single DGX Spark: vLLM + DSpark with custom INT8 draft kernels.
+- [vLLM recipe](https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini?hardware=dgx_spark_gb10&features=reasoning%2Cspec_decoding%2Ctool_calling)
 
 ## Deepseek v4.1 Flash
 
