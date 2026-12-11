@@ -7,6 +7,7 @@ tags:
 
 > See also [models](models.md) for a specific model / recipe.
 
+- [dgpp](https://github.com/HawkBearPig/dgpp) : Optimized inference for the DGX Spark and spark clusters.
 - [FreeToken](https://github.com/FlashML-org/FreeToken) : Local inference engine with Bandwidth-Adaptive Execution.
 - [Hyperflare](https://github.com/NVIDIA/hyperflare-inference) : a local inference server for NVIDIA SM120/SM121 GPUs.
 - [Lucebox](https://github.com/Luce-Org/lucebox) : LLM speculative inference server for heterogeneous hardware & consumer GPUs (esp. AMD GPUs).
