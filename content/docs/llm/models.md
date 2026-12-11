@@ -7,11 +7,12 @@ tags:
 
 > AI models and recipes
 
+- [All-uncensored-ai](https://0xcodila.com/uncensored-ai/) : Your own uncensored AI on your computer or phone.
+- [Club 3090](https://github.com/noonghunna/club-3090) : recipes for 3090/4090/5090 owners.
 - [Hugging face](https://huggingface.co/)
+- [MiaAI-Lab](https://github.com/MiaAI-Lab) : various recipes for popular models.
 - [Modelscope](https://www.modelscope.ai)
 - [Unsloth](https://unsloth.ai/docs)
-- [Club 3090](https://github.com/noonghunna/club-3090) : recipes for 3090/4090/5090 owners.
-- [MiaAI-Lab](https://github.com/MiaAI-Lab) : various recipes for popular models.
 
 ---
 
