@@ -94,22 +94,22 @@ Host *
 # Define a host alias named "myserver"
 Host myserver
     HostName 192.168.1.100           # The server's actual IP or domain name
-    User your_username               # Login username
+    User username                    # Login username
     Port 22                          # SSH port, defaults to 22 if not specified
     IdentityFile ~/.ssh/id_ed25519   # Path to the private key file used for this connection
 ```
 
 And then you can use `ssh myserver` as a shorthand to connect the remote machine. You need to type in the password for the first login.
 
-You can (and should) copy the public key over to the remote machine for a password-less login.
+Copy your public key to the remote server:
 
-**Windows client**
+**In your Windows client**
 
 ```powershell
 type $env:USERPROFILE\.ssh\id_ed25519.pub | ssh user@your-server-ip "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys && chmod 700 ~/.ssh && chmod 600 ~/.ssh/authorized_keys"
 ```
 
-**Ubuntu client**
+**In your Linux client**
 
 ```sh
 ssh-copy-id -i ~/.ssh/id_ed25519.pub user@your-server-ip
@@ -117,27 +117,35 @@ ssh-copy-id -i ~/.ssh/id_ed25519.pub user@your-server-ip
 
 ### Harden your SSH server
 
-Once you have established key-based (password-less) sudoer login. Consider disable login via a password to enhance security, especially when your PC is exposed to the internet. (directly or via port-forwarding)
+Once you have established key-based (password-less) login. Consider disable password-based login to enhance security, especially when your remote server is exposed to the internet, either directly or via port-forwarding.
 
-Add a custom sshd config file
+Add a custom sshd config file:
 
 ```sh
-sudo nano /etc/ssh/sshd_config.d/10-custom.conf
+sudo nano /etc/ssh/sshd_config
 ```
 
 with the content similar to this. [sshd config options](https://man7.org/linux/man-pages/man5/sshd_config.5.html).
 
-```txt {filename="/etc/ssh/sshd_config.d/10-custom.conf"}
-# /etc/ssh/sshd_config.d/10-custom.conf
-# Custom sshd config by Wen-Wei Tseng (sosiristseng)
+```txt {filename="/etc/ssh/sshd_config"}
 PasswordAuthentication no
 PermitRootLogin no
-# AllowUsers sosiristseng
+KbdInteractiveAuthentication no
+ChallengeResponseAuthentication no
 X11Forwarding no
 AllowAgentForwarding no
 ClientAliveInterval 300
 ClientAliveCountMax 2
 ```
+
+To allow SSH password logins **only from LAN computers** while requiring SSH keys (or blocking password logins) for everything else, use a Match Address block at the very end of `/etc/ssh/sshd_config`.
+
+```txt {filename="/etc/ssh/sshd_config"}
+Match Address 192.168.50.0/24
+    PasswordAuthentication yes
+```
+
+Replace `192.168.50.0/24` with your actual LAN subnet (or comma-separated subnets like `192.168.1.0/24`,`10.0.0.0/24` with no spaces)
 
 After saving the file, test your configuration,
 
