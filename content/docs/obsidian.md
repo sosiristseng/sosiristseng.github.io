@@ -23,13 +23,38 @@ Download and install the [installer](https://obsidian.md/download).
 
 See [Obsidian community](https://community.obsidian.md/) for available plugins.
 
-- [Advanced tables](https://github.com/tgrosinger/advanced-tables-obsidian)
-- [Calender Plus](https://github.com/mattmaiorana/calendar-plus)
+Installed plugins and their options are available in `vault\.obsidian` in JSON format.
+
+- [Advanced tables](https://github.com/tgrosinger/advanced-tables-obsidian) : easy table generation
+- [Calender Plus](https://github.com/mattmaiorana/calendar-plus) : daily notes on a calendar
 - [Clearing Unused Images](https://github.com/ozntel/oz-clear-unused-images-obsidian)
-- [Image Converter](https://github.com/xryul/obsidian-image-converter)
-- [Latex Suite](https://github.com/artisticat1/obsidian-latex-suite)
-- [Linter](https://github.com/platers/obsidian-linter)
-- [Outliner](https://github.com/vslinko/obsidian-outliner)
+- [Image Converter](https://github.com/xryul/obsidian-image-converter) : manage, compress, and resize images inside Obsidian
+- [Latex Suite](https://github.com/artisticat1/obsidian-latex-suite) : math formulae
+- [Linter](https://github.com/platers/obsidian-linter) : automatic formatting
+- [Outliner](https://github.com/vslinko/obsidian-outliner) : list formatting
 - [Tag Wrangler](https://github.com/pjeby/tag-wrangler)
-- [TODOseq](https://github.com/scross01/obsidian-todoseq)
-- [Zotlit](https://github.com/aidenlx/zotlit)
+- [TODOseq](https://github.com/scross01/obsidian-todoseq) : task management
+- [Zotlit](https://github.com/aidenlx/zotlit) : collaboration with [zotero](zotero.md)
+
+### Linter
+
+- Lint on save
+- Format tags in YAML
+- Move tags to YAML
+- Body tag operation: remove whole tag
+- YAML time step
+- Time step format: `YYYY-MM-DD, HH:mm:ss` to be compatible with Obsidian's date and time format.
+
+### LaTeX suite
+
+- Snippets: disabled
+- Conceal: disabled
+
+## Writing literature notes with Zotero
+
+See how to set up [zotero](zotero.md)
+
+- Use Zotero for literature metadata and citations in Word and Google docs.
+- Sync PDF files on Koofr or in the obsidian vault (using Zotmoov to move attachments there).
+- Annotate the PDF files with Zotlit.
+- Write literature notes with Zotlit.
