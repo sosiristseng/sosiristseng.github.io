@@ -5,9 +5,10 @@ tags:
   - document
 ---
 
-[Zotero](https://www.zotero.org/) is an open source reference manager.
+[Zotero](https://www.zotero.org/) is an open source reference manager. It works locally and supports extensions.
 
 - [Zotero Chinese community](https://zotero-chinese.com/)
+- [Zotero usage by NTU library](https://tul.blog.ntu.edu.tw/archives/23584)
 
 <!--more-->
 
@@ -25,14 +26,6 @@ sudo apt update && sudo apt install -y zotero
 ```
 
 **Windows**
-
-chocolatey:
-
-```powershell
-choco install zotero
-```
-
-winget:
 
 ```powershell
 winget install DigitalScholar.Zotero
@@ -60,9 +53,11 @@ Free online storage spaces supporting the WebDAV protocol.
 - [koofr](https://koofr.eu/) (Slovenia(EU)-based): 10GB free. See [Koofr with Zotero via WebDAV](https://koofr.eu/blog/posts/koofr-with-zotero-via-webdav) for details.
 - [Infinicloud](https://infini-cloud.net/en/index.html) (Japan-based): 20 GB free. See [connecting Zotero and infinicloud](https://infini-cloud.net/en/clients_zotero.html)
 
-In Zotero settings: `Sync` => `File Syncing`, enable sync attachment files in My Library and choose WebDAV. Follow the instructions from the service provider to setup and login their service. For the Koofr example,
+In Zotero settings: `Sync` => `File Syncing`, enable sync attachment files in My Library and choose WebDAV. Follow the instructions from the service provider to setup and login their service.
 
-![Zotero WebDav Koofr](https://github.com/user-attachments/assets/317dc7a0-d588-4ed2-bbd8-eb05feb7913f)
+- URL: `app.koofr.net/dav/Koofr`
+- Username: your registration email on Koofr
+- Password: In Koofr, open the _Account Settings Menu_ in **Preferences** under **Password** . You can generate and name a new password to use only with Zotero.
 
 ### Use ZotMoov
 
@@ -90,11 +85,11 @@ You can customize the citation key creation by editing `Better BibTeX` -> `Citat
 auth.lower + year
 ```
 
-## Zotero and Obsidian collaboration
+### Zotero and Obsidian collaboration
 
 See the [Zotlit](https://github.com/aidenlx/zotlit) Obsidian plugin.
 
-## Copy Zotero item link
+### Copy Zotero item link
 
 To copy a direct Zotero item link (`zotero://select/...`),
 
