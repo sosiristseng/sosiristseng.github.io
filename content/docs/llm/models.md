@@ -85,9 +85,9 @@ Running with `llama.cpp` or GGUF-compatible engines:
 
 ## Deepseek v4.1 Flash
 
-- [sybil's recipe](https://github.com/sybil-solutions/dsv41-flash-offload) : DeepSeek-V4.1-Flash EXL3 on one 24 GB RTX 3090 + DDR4 + NVMe.
-- [jayleaton's recipe](https://github.com/jayleaton/deepseek-v41-tensorfold-spark) : DeepSeek-V4.1-Flash on 2x DGX Spark with TensorFold.
-- [MiaAI's recipe](https://github.com/MiaAI-Lab/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks) : DeepSeek-V4.1-Flash-1017 EXL3 on 2x DGX Sparks with TensorFold.
+> Running the [Deepseek v4.1 flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) model
+
+- [MiaAI's recipe](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks) : DeepSeek-V4.1-Flash-1017 EXL3 on 2x DGX Sparks with TensorFold.
 
 ## Gemma4
 
