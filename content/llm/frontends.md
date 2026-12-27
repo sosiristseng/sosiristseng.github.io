@@ -3,7 +3,7 @@ title: LLM frontends
 tags:
   - bookmarks
 created: 2026-12-26, 16:19:50
-modified: 2026-12-26, 17:15:12
+modified: 2026-12-27, 21:40:38
 ---
 
 # LLM frontends
@@ -20,13 +20,13 @@ modified: 2026-12-26, 17:15:12
 
 ## Coding agents
 
-- [Codewhale](https://codewhale.net/): previously called `deepseek-tui`.
-- [Microsoft FreeHand](https://github.com/microsoft/FreeHand)
-- [mini swe agent](https://mini-swe-agent.com/): a minimalist agent for coding.
-- [Minimax code](https://github.com/MiniMax-AI/minimax-code) by Minimax.
-- [OpenCode](https://opencode.ai/) and [OpenChamber](https://openchamber.dev/).
-- [pi coding agent](https://pi.dev/): a minimalist agent. See also [oh-my-pi](https://github.com/can1357/oh-my-pi) for a preconfigured pi agent.
-- [Qwen code](https://github.com/qwenLM/qwen-code) by Qwen.
+- [Codewhale](https://codewhale.net/): previously called `deepseek-tui`
+- [mini swe agent](https://mini-swe-agent.com/): a minimalist agent for coding
+- [Minimax code](https://github.com/MiniMax-AI/minimax-code) by Minimax
+- [GitHub Copilot](https://github.com/features/copilot) by GitHub
+- [OpenCode](https://opencode.ai/) and [OpenChamber](https://openchamber.dev/)
+- [pi coding agent](https://pi.dev/): a minimalist agent. See also [oh-my-pi](https://github.com/can1357/oh-my-pi) for a preconfigured pi agent
+- [Qwen code](https://github.com/qwenLM/qwen-code) by Qwen
 
 ### Deepseek harness
 
@@ -56,6 +56,8 @@ modified: 2026-12-26, 17:15:12
 ## Skills
 
 > [Agent skills](https://agentskills.io/) are a lightweight, open format for extending AI agent capabilities with specialized knowledge and workflows. Skills are contextual and auto-loaded based on your conversation. When a request matches a skill's triggers, the agent loads and applies the relevant skill to provide accurate, up-to-date guidance.
+
+You can find a skill via `npx skills find <name>` and install it via `npx skills add <name>`
 
 - [figures4papers](https://github.com/ChenLiu-1996/figures4papers) : Agent skills with Python scripts to make high-quality figures for publications
 - [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) : Teach your agent to use [Obsidian](../obsidian.md) CLI.
