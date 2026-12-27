@@ -3,7 +3,7 @@ title: SSH
 tags:
   - cli
 created: 2026-12-26, 16:19:51
-modified: 2026-12-26, 16:50:43
+modified: 2026-12-27, 23:41:11
 ---
 
 # SSH
@@ -125,21 +125,24 @@ Once you have established key-based (password-less) login. Consider disable pass
 Add a custom sshd config file:
 
 ```sh
-sudo nano /etc/ssh/sshd_config
+sudo nano /etc/ssh/sshd_config.d/10-custom.conf
 ```
 
-with the content similar to this. [sshd config options](https://man7.org/linux/man-pages/man5/sshd_config.5.html).
+with the content similar to the following,
 
-```txt {filename="/etc/ssh/sshd_config"}
+```txt
 PasswordAuthentication no
 PermitRootLogin no
 KbdInteractiveAuthentication no
-ChallengeResponseAuthentication no
 X11Forwarding no
-AllowAgentForwarding no
 ClientAliveInterval 300
 ClientAliveCountMax 2
+Match Address 192.168.50.0/24,192.168.100.0/24,192.168.101.0/24
+    PasswordAuthentication yes
+Match all
 ```
+
+(See also [sshd config options](https://man7.org/linux/man-pages/man5/sshd_config.5.html))
 
 To allow SSH password logins **only from LAN computers** while requiring SSH keys (or blocking password logins) for everything else, use a Match Address block at the very end of `/etc/ssh/sshd_config`.
 
@@ -148,18 +151,12 @@ Match Address 192.168.50.0/24
     PasswordAuthentication yes
 ```
 
-Replace `192.168.50.0/24` with your actual LAN subnet (or comma-separated subnets like `192.168.1.0/24`,`10.0.0.0/24` with no spaces)
+Replace `192.168.50.0/24` with your actual LAN subnet. (or comma-separated subnets like `192.168.1.0/24`,`10.0.0.0/24` with no spaces. Remember to add `Match all` for the last line.
 
-After saving the file, test your configuration,
-
-```sh
-sudo sshd -t
-```
-
-Normally this should not print any output. If everything is right, restart the SSH service.
+After saving the file, apply your configuration.
 
 ```sh
-sudo systemctl restart ssh
+sudo sshd -t && sudo systemctl restart ssh
 ```
 
 ### Key-based login for a new user

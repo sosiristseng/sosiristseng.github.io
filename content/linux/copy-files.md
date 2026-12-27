@@ -5,7 +5,7 @@ tags:
   - linux
   - windows
 created: 2026-12-26, 16:19:50
-modified: 2026-12-26, 21:59:08
+modified: 2026-12-27, 23:39:02
 ---
 
 # Copy files
@@ -67,7 +67,7 @@ rsync -avh --progress sourcefolder /destinationfolder --exclude thefoldertoexclu
 
 ## Copy files over SSH
 
-See [SSH](ssh.md)
+[[ssh#Transfer files over SSH]]
 
 [^2]: https://stackoverflow.com/questions/39514510/exclude-directories-from-tar-archive-with-a-tarignore-file
 [^3]: https://www.gnu.org/software/tar/manual/html_node/exclude.html#index-exclude_002dignore
