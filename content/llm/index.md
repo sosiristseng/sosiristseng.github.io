@@ -3,19 +3,17 @@ title: LLMs
 tags:
   - bookmarks
 created: 2026-12-26, 16:19:50
-modified: 2026-12-26, 17:14:51
+modified: 2026-12-28, 11:32:05
 ---
 
 # LLMs
 
 Large language models (LLMs), APIs, agents, and harnesses.
 
-- [LLM models](models.md) : giant tables of numbers
-- [LLM front ends](frontends.md) : interacting with engines
-
----
+## APIs
 
 - [awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) : Curated factory of every free AI API
+- [Litellm](https://github.com/BerriAI/litellm): The fastest, litest AI Gateway.
 
 ## Tools
 

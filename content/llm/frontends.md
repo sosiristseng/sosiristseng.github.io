@@ -3,7 +3,7 @@ title: LLM frontends
 tags:
   - bookmarks
 created: 2026-12-26, 16:19:50
-modified: 2026-12-27, 21:40:38
+modified: 2026-12-28, 11:38:01
 ---
 
 # LLM frontends
@@ -12,18 +12,19 @@ modified: 2026-12-27, 21:40:38
 
 - [Hermes agent](https://hermes-agent.nousresearch.com/)
 - [Lemonade](https://lemonade-server.ai/)
-- [Linger](https://github.com/simplexai-labs/linger)
+- [Linger](https://github.com/simplexai-labs/linger): Linger is An Open-Source Personal Agent That Runs Fully on Your PC.
+- [OpenLumara](https://github.com/Rose22/openlumara): OpenLumara is a modular, token-efficient AI harness/UI written from scratch in Python.
 - [OpenWebUI](https://github.com/open-webui/open-webui) : User-friendly AI Interface supporting multiple backends.
   - [oikb](https://github.com/open-webui/oikb) : Keep your Open WebUI Knowledge Bases in sync.
-- [TinyWebUI](https://github.com/TinySuiteHQ/TinyWebUI)
-- [Unsloth desktop](https://unsloth.ai/docs/desktop)
+- [TinyWebUI](https://github.com/TinySuiteHQ/TinyWebUI): A small, local-first chat workspace for any OpenAI-compatible model, with MCP tools.
+- [Unsloth desktop](https://unsloth.ai/docs/desktop): Unsloth Desktop is a free, open-source app for running and training AI models on your own local hardware.
 
 ## Coding agents
 
-- [Codewhale](https://codewhale.net/): previously called `deepseek-tui`
+- [Codewhale](https://codewhale.net/): open-source agent for terminal, web, and desktop.
 - [mini swe agent](https://mini-swe-agent.com/): a minimalist agent for coding
 - [Minimax code](https://github.com/MiniMax-AI/minimax-code) by Minimax
-- [GitHub Copilot](https://github.com/features/copilot) by GitHub
+- [GitHub Copilot](https://github.com/features/copilot) by GitHub / Microsoft
 - [OpenCode](https://opencode.ai/) and [OpenChamber](https://openchamber.dev/)
 - [pi coding agent](https://pi.dev/): a minimalist agent. See also [oh-my-pi](https://github.com/can1357/oh-my-pi) for a preconfigured pi agent
 - [Qwen code](https://github.com/qwenLM/qwen-code) by Qwen
