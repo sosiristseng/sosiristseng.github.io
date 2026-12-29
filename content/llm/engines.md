@@ -3,7 +3,7 @@ title: Inference engines
 tags:
   - bookmarks
 created: 2026-12-26, 16:19:50
-modified: 2026-12-28, 11:30:50
+modified: 2026-12-29, 21:04:39
 ---
 
 # Inference engines
@@ -17,6 +17,7 @@ modified: 2026-12-28, 11:30:50
 - [TensorFold](https://github.com/ashhart/TensorFold) : LLM Inference Engine for macOS Metal, CUDA and Vulkan.
 - [Tensorsharp](https://github.com/zhongkaifu/TensorSharp) : a native .NET LLM inference engine and agent runtime for GGUF models.
 - [warpgrid](https://github.com/cglab-public/warpgrid): Bare-metal C++20/GPU (CUDA, ROCm & Apple Metal) LLM inference engine.
+- [QEngine](https://github.com/bpx03/QEngine): Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows.
 ## llama.cpp
 
 [llama.cpp](https://github.com/ggml-org/llama.cpp) : LLM inference in C/C++ supporting `GGUF` format.
