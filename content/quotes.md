@@ -3,7 +3,7 @@ title: Quotes
 date: 2026-11-27
 tags: []
 created: 2026-12-26, 15:16:31
-modified: 2026-12-26, 15:31:41
+modified: 2026-12-29, 16:56:57
 ---
 
 # Quotes

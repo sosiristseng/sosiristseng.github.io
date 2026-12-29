@@ -3,7 +3,7 @@ title: LLM models
 tags:
   - bookmarks
 created: 2026-12-26, 16:19:50
-modified: 2026-12-28, 11:31:23
+modified: 2026-12-29, 16:59:48
 ---
 
 # LLM models
@@ -29,6 +29,10 @@ See [[inkling]]
 ## Qwen models
 
 See [[qwen]]
+
+## Mistral models
+
+See [[mistral]]
 
 ## Deepseek v4.1 Flash
 

@@ -4,7 +4,7 @@ date: 2024-04-02
 tags:
   - games
 created: 2026-12-26, 15:16:31
-modified: 2026-12-26, 15:39:47
+modified: 2026-12-29, 16:57:59
 ---
 
 # Stellaris console commands

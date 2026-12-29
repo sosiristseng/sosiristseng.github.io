@@ -1,8 +1,10 @@
 ---
 title: System monitors
-tags: []
+tags:
+  - linux
+  - windows
 created: 2026-12-26, 16:19:51
-modified: 2026-12-26, 16:49:16
+modified: 2026-12-29, 16:57:37
 ---
 
 # System monitors

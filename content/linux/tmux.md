@@ -2,9 +2,8 @@
 title: tmux
 tags:
   - cli
-  - ssh
 created: 2026-12-26, 16:19:51
-modified: 2026-12-27, 23:38:40
+modified: 2026-12-29, 16:59:12
 ---
 
 # tmux

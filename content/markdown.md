@@ -2,9 +2,9 @@
 title: Mardown
 tags:
   - bookmarks
-  - document
+  - doc
 created: 2026-12-26, 15:57:34
-modified: 2026-12-26, 15:57:45
+modified: 2026-12-29, 16:56:56
 ---
 
 # Mardown

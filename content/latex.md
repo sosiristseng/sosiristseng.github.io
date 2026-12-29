@@ -2,7 +2,7 @@
 title: LaTeX
 tags:
   - bookmarks
-  - document
+  - doc
 created: 2026-12-26, 15:57:51
 modified: 2026-12-26, 15:57:59
 ---

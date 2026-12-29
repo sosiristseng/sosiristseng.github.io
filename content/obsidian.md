@@ -1,7 +1,7 @@
 ---
 title: Obsidian
 created: 2026-12-26, 14:59:51
-modified: 2026-12-26, 15:03:23
+modified: 2026-12-29, 16:56:40
 tags:
   - doc
   - markdown
