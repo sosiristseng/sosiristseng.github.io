@@ -3,21 +3,24 @@ title: Inference engines
 tags:
   - bookmarks
 created: 2026-12-26, 16:19:50
-modified: 2026-12-29, 21:04:39
+modified: 2026-12-29, 21:26:13
 ---
 
 # Inference engines
 
 - [b-line](https://github.com/nxtlvlyt/b-line): High-throughput local LLM inference for Intel Arc Pro B70/B65/B60.
+- [Brilliance](https://github.com/adamczhang/Brilliance) : a native Windows 11 build of [Radiance](https://codeberg.org/StillDeadcode/radiance), the C++/HIP LLM inference engine, for AMD Radeon AI PRO R9700 cards.
 - [dgpp](https://github.com/HawkBearPig/dgpp) : Optimized inference for the DGX Spark and spark clusters.
+- [hibana](https://github.com/sharar-project/hibana): Fast Inference for NVIDIA DGX/RTX Spark.
 - [Hyperflare](https://github.com/NVIDIA/hyperflare-inference) : a local inference server for NVIDIA SM103/SM120/SM121 GPUs GPUs.
 - [Lucebox](https://github.com/Luce-Org/lucebox) : LLM speculative inference server for heterogeneous hardware & consumer GPUs (esp. AMD GPUs).
 - [ninfer-all](https://github.com/iamwavecut/ninfer-all) : run language models on your NVIDIA GPU, from Pascal to consumer Blackwell.
+- [QEngine](https://github.com/bpx03/QEngine): Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows.
 - [TabbyAPI](https://github.com/theroyallab/tabbyAPI/) the official API server for [exllamav3](https://github.com/turboderp-org/exllamav3) backend, an inference library for the EXL3 quantization format (smaller bit per weight).
 - [TensorFold](https://github.com/ashhart/TensorFold) : LLM Inference Engine for macOS Metal, CUDA and Vulkan.
 - [Tensorsharp](https://github.com/zhongkaifu/TensorSharp) : a native .NET LLM inference engine and agent runtime for GGUF models.
 - [warpgrid](https://github.com/cglab-public/warpgrid): Bare-metal C++20/GPU (CUDA, ROCm & Apple Metal) LLM inference engine.
-- [QEngine](https://github.com/bpx03/QEngine): Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows.
+
 ## llama.cpp
 
 [llama.cpp](https://github.com/ggml-org/llama.cpp) : LLM inference in C/C++ supporting `GGUF` format.
