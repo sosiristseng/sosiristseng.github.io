@@ -1,10 +1,12 @@
 ---
 title: Qwen models
 created: 2026-12-28, 10:41:43
-modified: 2026-12-28, 11:19:13
+modified: 2026-12-29, 21:12:16
 ---
 
 # Qwen models
+
+- [HyperQwen](https://github.com/syv-ai/HyperQwen) : Serve large Qwen models fast on GPUs you actually own.
 ## Qwen 4 35B A3B
 
 > Running the [Qwen 4 35B A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) model
