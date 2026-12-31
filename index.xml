@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>My notes</title>
+      <link>https://sosiristseng.github.io</link>
+      <description>Last 10 notes on My notes</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Mistal AI</title>
+    <link>https://sosiristseng.github.io/llm/mistral</link>
+    <guid>https://sosiristseng.github.io/llm/mistral</guid>
+    <description><![CDATA[ Mistal AI Mistral 5 announcement: mistral.ai/news/mistral-5/ Mistral 5 Nano Preview Mistral 5 Nano Preview, a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters tonyd2wild’s recipe: tweaked vLLM and model Djordje-Stojanovic’s recipe: tuned, accuracy kept. ]]></description>
+    <pubDate>Fri, 01 Jan 2027 00:34:28 GMT</pubDate>
+  </item><item>
+    <title>Inference engines</title>
+    <link>https://sosiristseng.github.io/llm/engines</link>
+    <guid>https://sosiristseng.github.io/llm/engines</guid>
+    <description><![CDATA[ Inference engines b-line: High-throughput local LLM inference for Intel Arc Pro B70/B65/B60. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 21:26:13 GMT</pubDate>
+  </item><item>
+    <title>Qwen models</title>
+    <link>https://sosiristseng.github.io/llm/qwen</link>
+    <guid>https://sosiristseng.github.io/llm/qwen</guid>
+    <description><![CDATA[ Qwen models HyperQwen : Serve large Qwen models fast on GPUs you actually own. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 21:12:16 GMT</pubDate>
+  </item><item>
+    <title>LLM models</title>
+    <link>https://sosiristseng.github.io/llm/models</link>
+    <guid>https://sosiristseng.github.io/llm/models</guid>
+    <description><![CDATA[ LLM models General lists All-uncensored-ai : Your own uncensored AI on your computer or phone. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 21:04:18 GMT</pubDate>
+  </item><item>
+    <title>SSH</title>
+    <link>https://sosiristseng.github.io/linux/ssh</link>
+    <guid>https://sosiristseng.github.io/linux/ssh</guid>
+    <description><![CDATA[ SSH Tips about the secure shell (SSH) Install SSH Both SSH server and client Windows Check if SSH components are installed. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 20:59:09 GMT</pubDate>
+  </item><item>
+    <title>tmux</title>
+    <link>https://sosiristseng.github.io/linux/tmux</link>
+    <guid>https://sosiristseng.github.io/linux/tmux</guid>
+    <description><![CDATA[ tmux Arch Wiki: tmux Linux Handbook: tmux tmux is a terminal multiplexer: it enables a number of terminals to be created, accessed, and controlled from a single screen. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:59:12 GMT</pubDate>
+  </item><item>
+    <title>Publish Julian Jupyter notebooks</title>
+    <link>https://sosiristseng.github.io/blog/20250219-julia-jupyter-notebooks-publish</link>
+    <guid>https://sosiristseng.github.io/blog/20250219-julia-jupyter-notebooks-publish</guid>
+    <description><![CDATA[ Publish Julian Jupyter notebooks This post will demonstrate my template repository about Oudated Will update soon How to use Docker to build a Julian Jupyter notebooks runtime environment. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:58:47 GMT</pubDate>
+  </item><item>
+    <title>Stellaris console commands</title>
+    <link>https://sosiristseng.github.io/stellaris</link>
+    <guid>https://sosiristseng.github.io/stellaris</guid>
+    <description><![CDATA[ Stellaris console commands Stellaris console commands Stellaris IDs Stellaris cheats Stellaris mods Civics effect force_add_civic = &lt;civic_id&gt; Wiki: Civics. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:57:59 GMT</pubDate>
+  </item><item>
+    <title>System monitors</title>
+    <link>https://sosiristseng.github.io/system-monitor</link>
+    <guid>https://sosiristseng.github.io/system-monitor</guid>
+    <description><![CDATA[ System monitors Neohtop neohtop is a MacOS-like monitoring tool for your system for Linux and Windows. Download from the project page. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:57:37 GMT</pubDate>
+  </item><item>
+    <title>Quotes</title>
+    <link>https://sosiristseng.github.io/quotes</link>
+    <guid>https://sosiristseng.github.io/quotes</guid>
+    <description><![CDATA[ Quotes Godfather II movie The Godfather II movie 1974 www.goodreads.com/quotes/12783145-if-you-hold-a-gun-and-i-hold-a-gun If you hold a gun and I hold a gun, we can talk about the law. ]]></description>
+    <pubDate>Tue, 29 Dec 2026 16:56:57 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
